@@ -1,0 +1,26 @@
+/* Card Component Styles */
+
+// The main container for the cards.
+.cards-container {
+    display: flex;
+    flex-wrap: wrap; // Allows cards to wrap to the next line
+    justify-content: space-between; // Distributes space between the cards
+    gap: 1.5rem; // Provides consistent spacing between cards
+  }
+  
+  // Styles for an individual card.
+  .card {
+    /* Default width for desktop: 3 cards per row */
+    flex-basis: calc(33.333% - 1rem); // 33.333% minus a small gap
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  
+    // Correction for mobile screens
+    @media (max-width: 768px) {
+      /* On smaller screens, cards will take up the full width */
+      flex-basis: 100%;
+    }
+  }
+  

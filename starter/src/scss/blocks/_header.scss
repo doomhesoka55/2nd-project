@@ -1,0 +1,55 @@
+@use '../utils/variables' as var;
+@use '../base/color' ; // Import color variables and mixins
+@use '../utils/mixins' ; // Import mixins
+// @use '../base/base.scss' as color; // Import color variables and mixins
+
+  
+header {
+    display: grid;
+    grid-template-columns: auto 1fr 1fr 1fr;
+    grid-template-rows: auto 1fr; // Three columns: logo, nav, and actions
+    justify-content: space-between; // Aligns items to the far left and right
+    align-items: var.$center; // Centers items vertically
+    padding: 1.5rem 2rem;
+    background-image: url(/src/img/background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-bottom: 1px solid color.$header-border-color;
+    min-height: 30px; // Ensures the header has a minimum height
+    position: sticky;
+    top: 0;
+
+    .header__logo {
+    grid-column: 1 / 2; // Places the logo in the first column
+    display: flex;
+    justify-self: unset;
+    align-items: center;
+    width: var.$logo-width;
+    height: var.$logo-height;
+    }
+    .header__nav {
+    grid-column: 2 / 4; // Spans the navigation across the middle columns
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    justify-content: last baseline; // Centers the navigation links
+    color: none;
+    }
+
+    .header__nav__list {
+    display: flex;
+    flex-direction: row;
+    justify-content:  baseline;
+    align-items: last baseline;
+    gap: 3rem; // Space between navigation links
+    list-style: none; // Removes default list styling
+    }
+    .header__nav__list__button1, .header__nav__list__button2, .header__nav__list__button3 {
+    @include mixins.button-style;
+    }
+    .header__nav__list__button1:hover, .header__nav__list__button2:hover, .header__nav__list__button3:hover {
+    @include mixins.button-hover;
+    }
+}

@@ -1,0 +1,6 @@
+@use '../src/scss/utils/utils.scss';
+@use '../src/scss/blocks/header.scss';
+
+.header {
+  @extend header;
+}

@@ -1,0 +1,63 @@
+header, .header {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr 1fr;
+  grid-template-rows: auto 1fr;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background-image: url(/src/img/background.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-bottom: 1px solid #e9ecef;
+  min-height: 30px;
+  position: sticky;
+  top: 0;
+}
+header .header__logo, .header .header__logo {
+  grid-column: 1/2;
+  display: flex;
+  justify-self: unset;
+  align-items: center;
+  width: 200px;
+  height: auto;
+}
+header .header__nav, .header .header__nav {
+  grid-column: 2/4;
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  justify-content: last baseline;
+  color: none;
+}
+header .header__nav__list, .header .header__nav__list {
+  display: flex;
+  flex-direction: row;
+  justify-content: baseline;
+  align-items: last baseline;
+  gap: 3rem;
+  list-style: none;
+}
+header .header__nav__list__button1, .header .header__nav__list__button1, header .header__nav__list__button2, .header .header__nav__list__button2, header .header__nav__list__button3, .header .header__nav__list__button3 {
+  dispaly: inline-block;
+  background-color: #35B8CD;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  width: 120px;
+  height: 40px;
+}
+header .header__nav__list__button1:hover, .header .header__nav__list__button1:hover, header .header__nav__list__button2:hover, .header .header__nav__list__button2:hover, header .header__nav__list__button3:hover, .header .header__nav__list__button3:hover {
+  background-color: #72AE72;
+  box-shadow: 0 4px 8px rgba(73, 118, 166, 0.5);
+  transition: all 0.3s ease;
+  padding: 13px;
+}
+
+/*# sourceMappingURL=main.css.map */
